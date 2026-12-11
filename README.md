@@ -1,3 +1,5 @@
+https://alec-70.github.io/Red_Sox_Data_Engineering/reports/02_logistic_regression_whiff_report.html
+
 # Red Sox Player Data Platform
 
 Collects, cleans and loads the 2025 regular season (games involving the Red Sox) into PostgreSQL, then fits a
@@ -16,8 +18,6 @@ logistic-regression model of whiff probability per swing, P(whiff | swing).
 | `docs/zh/` | Chinese originals of the same documentation (their decision logs are authoritative), the original task prompts (`prompts/`) and older Chinese report renderings (`legacy_reports/`, not tracked) | Chinese |
 | `tests/` | Unit tests (pytest) | English |
 
-Chinese text lives only under `docs/zh/`. Code, notebooks, figures and HTML reports are English-only, and no code path
-loads or switches to Chinese labels.
 
 ## How to run
 
