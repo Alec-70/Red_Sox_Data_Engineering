@@ -1,0 +1,18 @@
+requests>=2.31
+pandas>=2.1,<3
+pyarrow>=14
+pybaseball==2.2.7
+sqlalchemy>=2.0
+psycopg[binary]>=3.1
+python-dotenv>=1.0
+tenacity>=8.2
+jupyter
+ipykernel
+pytest>=8
+# phase 2: modelling, validation, visualisation, reports
+scikit-learn>=1.5,<1.8
+statsmodels>=0.14,<0.15
+scipy>=1.11
+matplotlib>=3.8,<4
+joblib>=1.3
+nbconvert>=7.16
